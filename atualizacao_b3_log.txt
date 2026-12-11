@@ -4810,3 +4810,52 @@
 [2026-11-30 15:48:50] Salvos: Dados/df_preco_de_ajuste_atual_completo.parquet (104, 478) | Dados/df_valor_ajuste_contrato.parquet (93, 476)
 [2026-11-30 15:48:50] [warn] envio Supabase falhou: name '_enviar_para_supabase' is not defined
 [2026-11-30 15:48:51] Salvo JSON pt-BR de preços (texto): Dados/df_preco_de_ajuste_atual_completo.json
+[2026-12-11 18:13:06] Atualizando de 2026-11-27 até 2026-12-10 (DU B3: 10)
+[2026-12-11 18:13:10] [HTTP] ConsolidatedTradesDerivatives 2026-11-27 -> status=200 content-length=126563 t=3.67s
+[2026-12-11 18:13:10] [HTTP] md5=28c2039bdf1fc560afc8c3396aa969f6 bytes=619812 (ConsolidatedTradesDerivatives 2026-11-27)
+[2026-12-11 18:13:10] 2026-11-27: base longa atualizada; total linhas = 29936.
+[2026-12-11 18:13:11] 2026-11-27: preços/valores atualizados.
+[2026-12-11 18:13:31] [HTTP] ConsolidatedTradesDerivatives 2026-11-30 -> status=200 content-length=122979 t=19.56s
+[2026-12-11 18:13:31] [HTTP] md5=4149828897b26bc41776d86a1b3acea5 bytes=617161 (ConsolidatedTradesDerivatives 2026-11-30)
+[2026-12-11 18:13:32] 2026-11-30: base longa atualizada; total linhas = 30049.
+[2026-12-11 18:13:32] 2026-11-30: preços/valores atualizados.
+[2026-12-11 18:14:34] ! ConsolidatedTradesDerivatives @ 2026-12-01: falhou parse (HTTPSConnectionPool(host='arquivos.b3.com.br', port=443): Max retries exceeded with url: /bdi/table/export/csv?lang=pt-B)
+[2026-12-11 18:14:34] ! ConsolidatedTradesDerivatives: sem dados até 15 DUs atrás para 2026-12-01
+[2026-12-11 18:14:34] 2026-12-01: nenhum dado disponível — mantendo (sem atualização).
+[2026-12-11 18:14:57] [HTTP] ConsolidatedTradesDerivatives 2026-12-02 -> status=200 content-length=118602 t=22.05s
+[2026-12-11 18:14:57] [HTTP] md5=dea99171dc969e222198be61de7eb9b1 bytes=582769 (ConsolidatedTradesDerivatives 2026-12-02)
+[2026-12-11 18:14:57] 2026-12-02: base longa atualizada; total linhas = 30160.
+[2026-12-11 18:14:57] 2026-12-02: preços/valores atualizados.
+[2026-12-11 18:15:04] [HTTP] ConsolidatedTradesDerivatives 2026-12-03 -> status=200 content-length=119990 t=6.42s
+[2026-12-11 18:15:04] [HTTP] md5=546f7a5e712d59e498ea5ea1572b1627 bytes=587587 (ConsolidatedTradesDerivatives 2026-12-03)
+[2026-12-11 18:15:05] 2026-12-03: base longa atualizada; total linhas = 30271.
+[2026-12-11 18:15:05] 2026-12-03: preços/valores atualizados.
+[2026-12-11 18:15:28] [HTTP] ConsolidatedTradesDerivatives 2026-12-04 -> status=200 content-length=118829 t=22.77s
+[2026-12-11 18:15:28] [HTTP] md5=7393dd0c2aec7685921a6896b174df06 bytes=587152 (ConsolidatedTradesDerivatives 2026-12-04)
+[2026-12-11 18:15:28] 2026-12-04: base longa atualizada; total linhas = 30382.
+[2026-12-11 18:15:29] 2026-12-04: preços/valores atualizados.
+[2026-12-11 18:15:31] [HTTP] ConsolidatedTradesDerivatives 2026-12-07 -> status=200 content-length=119579 t=1.97s
+[2026-12-11 18:15:31] [HTTP] md5=fbaa10c80e07e9587a2ca812c3007024 bytes=590030 (ConsolidatedTradesDerivatives 2026-12-07)
+[2026-12-11 18:15:32] 2026-12-07: base longa atualizada; total linhas = 30493.
+[2026-12-11 18:15:32] 2026-12-07: preços/valores atualizados.
+[2026-12-11 18:15:48] [HTTP] ConsolidatedTradesDerivatives 2026-12-08 -> status=200 content-length=122498 t=15.44s
+[2026-12-11 18:15:48] [HTTP] md5=1bea9e5201e12f80398011d4b198ee14 bytes=598707 (ConsolidatedTradesDerivatives 2026-12-08)
+[2026-12-11 18:15:48] 2026-12-08: base longa atualizada; total linhas = 30604.
+[2026-12-11 18:15:48] 2026-12-08: preços/valores atualizados.
+[2026-12-11 18:15:53] [HTTP] ConsolidatedTradesDerivatives 2026-12-09 -> status=200 content-length=121724 t=4.72s
+[2026-12-11 18:15:53] [HTTP] md5=07680ec217039443f11aece6b0f69362 bytes=598217 (ConsolidatedTradesDerivatives 2026-12-09)
+[2026-12-11 18:15:53] 2026-12-09: base longa atualizada; total linhas = 30715.
+[2026-12-11 18:15:53] 2026-12-09: preços/valores atualizados.
+[2026-12-11 18:15:59] [HTTP] ConsolidatedTradesDerivatives 2026-12-10 -> status=200 content-length=122508 t=4.89s
+[2026-12-11 18:15:59] [HTTP] md5=c8695f7da5abdaae2db18d44d0c08b53 bytes=602058 (ConsolidatedTradesDerivatives 2026-12-10)
+[2026-12-11 18:15:59] 2026-12-10: base longa atualizada; total linhas = 30826.
+[2026-12-11 18:15:59] 2026-12-10: preços/valores atualizados.
+[2026-12-11 18:15:59] [today-check] Coleta EXATA do dia 2026-12-10 (sem backfill).
+[2026-12-11 18:16:04] [HTTP] ConsolidatedTradesDerivatives 2026-12-10 -> status=200 content-length=122508 t=4.53s
+[2026-12-11 18:16:04] [HTTP] md5=c8695f7da5abdaae2db18d44d0c08b53 bytes=602058 (ConsolidatedTradesDerivatives 2026-12-10)
+[2026-12-11 18:16:04] [today-ok] Dados encontrados para 2026-12-10: 111 linhas.
+[2026-12-11 18:16:04] 2026-12-10: base longa atualizada (hoje); total linhas = 30826.
+[2026-12-11 18:16:04] 2026-12-10: preços/valores de HOJE adicionados.
+[2026-12-11 18:16:07] Salvos: Dados/df_preco_de_ajuste_atual_completo.parquet (105, 486) | Dados/df_valor_ajuste_contrato.parquet (94, 484)
+[2026-12-11 18:16:07] [warn] envio Supabase falhou: name '_enviar_para_supabase' is not defined
+[2026-12-11 18:16:07] Salvo JSON pt-BR de preços (texto): Dados/df_preco_de_ajuste_atual_completo.json

@@ -1044,7 +1044,8 @@ def checkar_portifolio(assets, quantidades, compra_especifica, dia_compra, df_co
             new_ids = range(int(max_id) + 1, int(max_id) + 1 + num_missing)
 
             # substituir os NaNs com esses novos valores
-            df_teste.loc[df_teste['Id'].isna(), 'Id'] = list(new_ids)
+            if num_missing:  # [id-fix]
+                df_teste.loc[df_teste['Id'].isna(), 'Id'] = list(new_ids)
 
             # garantir que a coluna seja inteira, se quiser
             df_teste['Id'] = df_teste['Id'].astype(int)
@@ -1229,7 +1230,8 @@ def att_portifosições():
     new_ids = range(int(max_id) + 1, int(max_id) + 1 + num_missing)
 
     # substituir os NaNs com esses novos valores
-    df_portifolio.loc[df_portifolio['Id'].isna(), 'Id'] = list(new_ids)
+    if num_missing:  # [id-fix]
+        df_portifolio.loc[df_portifolio['Id'].isna(), 'Id'] = list(new_ids)
 
     # garantir que a coluna seja inteira, se quiser
     df_portifolio['Id'] = df_portifolio['Id'].astype(int)
